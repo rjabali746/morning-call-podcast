@@ -17,6 +17,18 @@
       <link>https://rjabali746.github.io/morning-call-podcast</link>
     </image>
     <item>
+      <title>Morning Call - 16/12/2026</title>
+      <description>Principais notícias de crédito e finanças - Morning Call - 16/12/2026</description>
+      <pubDate>Wed, 16 Dec 2026 09:18:12 +0000</pubDate>
+      <guid isPermaLink="false">https://rjabali746.github.io/morning-call-podcast/audio/podcast_20261216_091812.mp3</guid>
+      <enclosure url="https://rjabali746.github.io/morning-call-podcast/audio/podcast_20261216_091812.mp3"
+                 length="6283872"
+                 type="audio/mpeg"/>
+      <itunes:duration>6:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Roberto Jabali</itunes:author>
+    </item>
+    <item>
       <title>Morning Call - 15/12/2026</title>
       <description>Principais notícias de crédito e finanças - Morning Call - 15/12/2026</description>
       <pubDate>Tue, 15 Dec 2026 09:18:12 +0000</pubDate>
@@ -24,7 +36,7 @@
       <enclosure url="https://rjabali746.github.io/morning-call-podcast/audio/podcast_20261215_091812.mp3"
                  length="6115680"
                  type="audio/mpeg"/>
-      <itunes:duration>6:22</itunes:duration>
+      <itunes:duration>10:00</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:author>Roberto Jabali</itunes:author>
     </item>
@@ -119,18 +131,6 @@
       <guid isPermaLink="false">https://rjabali746.github.io/morning-call-podcast/audio/podcast_20261203_091816.mp3</guid>
       <enclosure url="https://rjabali746.github.io/morning-call-podcast/audio/podcast_20261203_091816.mp3"
                  length="6394752"
-                 type="audio/mpeg"/>
-      <itunes:duration>10:00</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:author>Roberto Jabali</itunes:author>
-    </item>
-    <item>
-      <title>Morning Call - 02/12/2026</title>
-      <description>Principais notícias de crédito e finanças - Morning Call - 02/12/2026</description>
-      <pubDate>Wed, 02 Dec 2026 09:18:10 +0000</pubDate>
-      <guid isPermaLink="false">https://rjabali746.github.io/morning-call-podcast/audio/podcast_20261202_091810.mp3</guid>
-      <enclosure url="https://rjabali746.github.io/morning-call-podcast/audio/podcast_20261202_091810.mp3"
-                 length="5844096"
                  type="audio/mpeg"/>
       <itunes:duration>10:00</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
